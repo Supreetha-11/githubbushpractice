@@ -1,0 +1,5 @@
+Browser chrome
+url local@hg 
+username admin
+password admin@123
+https://chatgpt.com/s/t_68ea312665108191b0ee279e87fd67c6
